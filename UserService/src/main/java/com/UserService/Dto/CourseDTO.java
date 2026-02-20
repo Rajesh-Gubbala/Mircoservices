@@ -1,0 +1,22 @@
+package com.UserService.Dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class CourseDTO {
+	
+	private Long id;
+	
+	private String CourseName;
+	
+	private Double price;
+	
+	private String Description;
+
+}
